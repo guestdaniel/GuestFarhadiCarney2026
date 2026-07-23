@@ -1,8 +1,8 @@
 # Introduction
 This is the README file for "A computational model of the mammalian auditory periphery with a closed-loop medial olivocochlear reflex simulating across-channel efferent gain control" by Guest, Farhadi, and Carney (2026), published in JASA.
-This code repository focuses on replicating the figures and analyses from the paper; if you wish to use the model described in the article, instead navigate to <https://github.com/guestdaniel/EfferentModel_GuestFarhadiCarney2026>.
+This code repository focuses on replicating the figures and analyses from the paper; if you wish to use the model itself for your own simulations, instead navigate to <https://github.com/guestdaniel/EfferentModel_GuestFarhadiCarney2026>.
 
-Please direct questions and inquiries to <daniel_guest@urmc.rochester.edu>.
+Please direct questions and inquiries to <daniel-guest@uiowa.edu>
 
 # Organization
 ## Repository
